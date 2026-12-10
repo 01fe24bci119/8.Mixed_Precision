@@ -32,9 +32,7 @@ python src/step0_check.py
 ```
 > **Command Explanation:** Confirms the NVIDIA RTX 4500 Ada Generation GPU, compute capability `8.9`, `24.0 GB` memory, and Tensor Core availability.
 
-![NVIDIA-SMI and Pip Check](ss/step0_nvidia_smi_and_pip.png)
 
-![Step 0 GPU Check and Dataset Setup](ss/step0_check_and_lab_common.png)
 
 ---
 
