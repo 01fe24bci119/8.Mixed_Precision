@@ -153,7 +153,6 @@ python src/step5_compare.py
 
 ![Time per epoch and Peak GPU memory comparison](results/graphs/comparison.png)
 
-### Simple Explanation of the Chart
 * **Time per epoch (s):** Shows epoch time dropping sharply as batch size increases from `32` to `256`, and at larger batch sizes (`256`, `512`, `1024`, `2048`) `AMP` runs noticeably faster per epoch than `FP32` (for example, `0.7321 s` vs. `1.2229 s` at batch size `256` and `0.8411 s` vs. `1.4634 s` at batch size `2048`).
 * **Peak GPU memory (MB):** Shows `AMP` using substantially less peak GPU memory than `FP32` across batch sizes—such as `2293.19 MB` vs. `6177.55 MB` at batch size `2048`.
 
